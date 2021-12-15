@@ -1,4 +1,4 @@
-Grande is a clone of the popular blogging site, Medium. Medium allows anyone to create a blog and earn money based on 'reading time.'
+No Flak is a clone of the popular blogging site, Substack. It allows anyone to create or subscribe to blogs in a user friendly manner.
 
 ## 1. Getting project live on Heroku (0.5 days)
 
@@ -9,7 +9,7 @@ Grande is a clone of the popular blogging site, Medium. Medium allows anyone to 
 * Functional demo login that can be used without creating a 'real' account.
 * Some posts will be subscriber only and there will be a point early in the post where only logged in subscribers can continue to read.
 
-##3. Stories/Posts (2 days)
+## 3. Stories/Posts (2 days)
 
 * When logged in, users can create, edit and delete their own posts.
 * A users show page will show the titles  and subtitles of all their posts along with like and comment buttons. Only subscribers can click the like and comment buttons. 
@@ -17,20 +17,20 @@ Grande is a clone of the popular blogging site, Medium. Medium allows anyone to 
 * Posts button links to users own posts
 * User can choose to edit his own post by clicking a button at the top of his post
 
-##4 Comments and Replies (2 days)
+## 4 Comments and Replies (2 days)
 * User can comment on posts and reply to comments when logged in
 * The bottom of each post displays the comments
 
-##5. Subscribe (2 days)
+## 5. Subscribe (2 days)
 * Users can subscribe to the free version of any blog.
 * Logged in users can view their subscriptions in account settings
 * Logged out user's can't subscribe
 
-##6. Likes (1 day)
+## 6. Likes (1 day)
 * Logged in subscribers can like posts
 * Logged in users can like replies
 
-##7. Production README (0.5 days)
+## 7. Production README (0.5 days)
 
 ## Bonus
 
