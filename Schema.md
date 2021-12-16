@@ -32,7 +32,7 @@
 |`updated_at`       | datetime | not null                       |
 
 * `author_id` references `users`
-* `index on [:author_id, title], unique: true`
+* `index on [:author_id, :title], unique: true`
 
 
 ### `posts`
