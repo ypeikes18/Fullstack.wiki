@@ -1,7 +1,7 @@
 ## Postgres Database Schema
 ----------------------------
 
-`users`
+### `users`
 ----------------------------
 
 |column name      |data type |details|   
@@ -19,7 +19,7 @@
 * index on `session_token, unique: true`
 * index on `name`
 
-`blogs`
+### `blogs`
 ----------------------------
 
 |column name      |data type |details|   
@@ -35,7 +35,7 @@
 * `index on [:author_id, title], unique: true`
 
 
-`posts`
+### `posts`
 ----------------------------
 
 |column name      |data type |details|   
@@ -55,7 +55,7 @@
 * `blog_id` references `blogs`
 
 
-`comments`
+### `comments`
 ----------------------------
 
 |column name      |data type |details|   
@@ -72,7 +72,7 @@
 * `commenter_id` references `users`
 * `parent_comment_id` references `comments`
 
-`subscriptions`
+### `subscriptions`
 ----------------------------
 
 |column name      |data type |details|   
@@ -87,7 +87,7 @@
 * `subscriber_id` references `users`
 * `blog_id` references `blogs`
 
-`likes`
+### `likes`
 ----------------------------
 
 |column name      |data type |details|   
