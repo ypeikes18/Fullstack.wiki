@@ -1,3 +1,4 @@
+Welcome to the no-flak wiki!
 
 ### Design Docs
 ***
