@@ -9,10 +9,10 @@
 ### `users`
 
 * `GET /api/users/:id` - returns user's profile page containing, their name, bio, blogs they write and blogs they subscribe to
-* `GET /api/blogs/:blog_id/:subscribers` - returns all the subscribers to a blog
-* `POST /api/users` - creates a new user and returns new user's show page
-* `PATCH /api/users/:id` - edit user's info if user is logged in
-* `DELETE /api/users/:id` - user can delete his account when logged in
+* `GET /api/:blogs/:blog_id/subscribers` - returns all the subscribers to a blog
+* `POST /api/:users` - creates a new user and returns new user's show page
+* `PATCH /api/:users/:id` - edit user's info if user is logged in
+* `DELETE /api/:users/:id` - user can delete his account when logged in
 
 ### `blogs`
 
@@ -39,7 +39,7 @@ We omit the request for all a blog's posts since that appears on the blog's prof
 
 ### `comments`
 
-* `POST /api/:comments` - creates a new comment for the logged in user
+* `POST /api/:comments` - logged in users can comment on a post
 * `PATCH /api/:comments/:id` - updates the comment with the given id
 * `DELETE /api/:comments/:id` - deletes the comment with the given id
 
@@ -51,8 +51,16 @@ We leave out the `GET` requests since comments post displays the comments
 
 * `GET /api/:users/user_id/subscriptions` - returns a user's subscriptions
 * `POST /api/:subscriptions` - creates a new subscription for the logged in user
-* `PATCH /api/:subscriptions/:id` - updates the subscription with the given id
 * `DELETE /api/:subscriptions/:id` - deletes the subscription with the given id
+
+### `likes`
+
+* `POST /api/:likes` - user can like a post
+* `DELETE /api/:likes/:id` - user can remove a like from a post
+
+Notes: 
+
+Likes will be displayed on the post pages and alongside the titles listed on the blog page. No get requests are required.
 
 
 
