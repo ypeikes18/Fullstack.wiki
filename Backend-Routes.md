@@ -14,6 +14,11 @@
 * `PATCH /api/users/:id` - edit user's info if user is logged in
 * `DELETE /api/users/:id` - user can delete his account when logged in
 
+### `session`
+
+* `POST /api/session` - logs in
+* `DELETE api/session` - logs out
+
 ### `blogs`
 
 * `GET /api/blogs/:id` - returns the home page of the blog with the given id
