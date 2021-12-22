@@ -9,10 +9,9 @@
 ### `users`
 
 * `GET /api/users/:id` - returns user's profile page containing, their name, bio, blogs they write and blogs they subscribe to
-* `GET /api/blogs/:blog_id/subscribers` - returns all the subscribers to a blog
+* `GET /api/blogs/:blog_id/subscriptions` - returns all the subscribers to a blog
 * `POST /api/users` - creates a new user and returns new user's show page
 * `PATCH /api/users/:id` - edit user's info if user is logged in
-* `DELETE /api/users/:id` - user can delete his account when logged in
 
 ### `session`
 
@@ -32,10 +31,10 @@ We don't have a route for user's blogs here since we have that on the user's pro
 
 ### `posts`
 
-* `GET /api/blogs/posts/:id` - returns the post with the given id
-* `POST /api/blogs/posts` - creates a new post in a blog for the logged in user
-* `PATCH /api/blogs/posts/:id` - updates the post with the given id
-* `DELETE /api/blogs/posts/:id` - deletes the post with the given id
+* `GET /api/blogs/:blog_id/posts/:id` - returns the post with the given id
+* `POST /api/blogs/:blog_id/posts` - creates a new post in a blog for the logged in user
+* `PATCH /api/blogs/:blog_id/posts/:id` - updates the post with the given id
+* `DELETE /api/blogs/:blog_id/posts/:id` - deletes the post with the given id
 
 Notes: 
 
@@ -44,13 +43,13 @@ We omit the request for all a blog's posts since that appears on the blog's prof
 
 ### `comments`
 
-* `POST /api/comments` - logged in users can comment on a post
+* `POST /api/posts/:post_id/comments` - logged in users can comment on a post
 * `PATCH /api/comments/:id` - updates the comment with the given id
 * `DELETE /api/comments/:id` - deletes the comment with the given id
 
 Notes: 
 
-We leave out the `GET` requests since comments post displays the comments
+We leave out the `GET` requests since comment's post displays the comments
 
 ### `subscriptions`
 
@@ -60,7 +59,7 @@ We leave out the `GET` requests since comments post displays the comments
 
 ### `likes`
 
-* `POST /api/likes` - user can like a post
+* `POST /api/posts/:post_id/likes` - user can like a post
 * `DELETE /api/likes/:id` - user can remove a like from a post
 
 Notes: 
