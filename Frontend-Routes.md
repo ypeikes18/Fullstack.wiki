@@ -4,10 +4,24 @@
   * App
     * `Navbar`
       * `NavLinks`
-      * `UserIcon`
-    * [Main_Component]
+      * `UserIcon` 
+    * [Main Component]
     * `Footer`
 ----------------------
+
+## If logged in:
+
+* `/` (exact)
+  * 
+
+-----------------------
+
+## If not logged in:
+
+----------------------
+
+## Either:
+
 
 
  
