@@ -1,5 +1,5 @@
 # Frontend Components
 
 * Root
-* * App
+  * App
 
