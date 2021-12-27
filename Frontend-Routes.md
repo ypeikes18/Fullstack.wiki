@@ -8,17 +8,26 @@
     * [Main Component]
     * `Footer`
 
-## If logged in:
+## Either:
 
-* `/` (exact)
-  * 
+* `/`
+  * `SplashContent`
+    * `SearchBar`
+    * `FeaturedPosts`
+    * `RevenueCalculator`
+* `blogs/blogId`
+  * `Posts`
+* `posts/postId`
+  * `Post` Note: Posts can be truncated for non-subscribers
+  * `likes`
+  * `Comments`
+ 
+## If logged in:
+    
 
 
 ## If not logged in:
 
-
-## Either:
-
-
+ 
 
  
