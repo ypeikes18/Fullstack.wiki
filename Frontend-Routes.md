@@ -2,6 +2,10 @@
 
 * Root
   * App
+    * `NavBar`
+      * `Logo`
+      * `SearchBar`
+      * `DropDowns`
     * [Main Component]
     * `Footer`
 
@@ -9,26 +13,28 @@
 
 * `/`
   * `SplashPage`
-    * `Logo`
-    * `SearchBar`
-    * `NavBar`
-      * `DropDowns`
     * `FeaturedPosts`
     * `RevenueCalculator`
 * `blogs/:blogId`
-  * `Posts`
+  * `LastPostPreview`
+  * `BlogNavBar`
+  * `PostsPreviewsIndex`
+    * `PostPreview`
 * `posts/:postId`
   * `Post` Note: Posts can be truncated for non-subscribers
     * `PostBody`
     * `likes`
-    * `Comments`
- 
+    * `CommentsIndex`
+      * `Comment`
+    * `BlogNavBar`
+    * `PostsPreviewsIndex` 
+      * `PostPreview`
+
 ## If logged in:
     
 
 
 ## If not logged in:
 
- 
 
  
