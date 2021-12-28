@@ -19,6 +19,12 @@
     * `BlurbsIndex`
       * `Blurb`
     * `RevenueCalculator`
+* `/login`
+  * `UserInfoForm`
+* `/signup`
+  * `UserInfoForm` (Same as logging in for the first step but contains an additional step)
+* `/signup/info`
+  * `SignUpForm` 
 * `blogs/:blogId`
   * `LastPostPreview`
   * `BlogNavBar`
