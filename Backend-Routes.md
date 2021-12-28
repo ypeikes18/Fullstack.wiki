@@ -40,6 +40,12 @@ Notes:
 
 We omit the request for all a blog's posts since that appears on the blog's profile page
 
+### `drafts`
+
+* `GET /api/blogs/:blog_id/drafts/:id` - returns the draft with the given id
+* `POST /api/blogs/:blog_id/drafts` - creates a new draft in a blog for the logged in user
+* `PATCH /api/blogs/:blog_id/drafts/:id` - updates the draft with the given id
+* `DELETE /api/blogs/:blog_id/drafts/:id` - deletes the draft with the given id
 
 ### `comments`
 
