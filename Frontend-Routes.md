@@ -2,25 +2,26 @@
 
 * Root
   * App
-    * `Navbar`
-      * `NavLinks`
-      * `UserIcon` 
     * [Main Component]
     * `Footer`
 
 ## Either:
 
 * `/`
-  * `SplashContent`
+  * `SplashPage`
+    * `Logo`
     * `SearchBar`
+    * `NavBar`
+      * `DropDowns`
     * `FeaturedPosts`
     * `RevenueCalculator`
-* `blogs/blogId`
+* `blogs/:blogId`
   * `Posts`
-* `posts/postId`
+* `posts/:postId`
   * `Post` Note: Posts can be truncated for non-subscribers
-  * `likes`
-  * `Comments`
+    * `PostBody`
+    * `likes`
+    * `Comments`
  
 ## If logged in:
     
