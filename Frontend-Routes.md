@@ -47,7 +47,7 @@
     * `BlogNavBar`
     * `PostsPreviewsIndex` 
       * `PostPreview`
-* '/posts/:postId/edit' (Only accessible if the logged in user is the owner of the blog)
+* `/posts/:postId/edit` (Only accessible if the logged in user is the owner of the blog)
   * `newPostForm` (Same form as creating a post but is populated with the posts existing content)
 
 
