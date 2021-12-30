@@ -25,20 +25,20 @@
   * `UserInfoForm` (Same as logging in for the first step but contains an additional step)
 * `/signup/info`
   * `SignUpForm` 
-* `blogs/:blogId`
+* `/blogs/:blogId`
   * `LastPostPreview`
   * `BlogNavBar`
   * `PostsPreviewsIndex`
     * `PostPreview`
-* `blogs/:blogId/dashboard` (Only accessible if the logged in user is the owner of the blog)
+* `/blogs/:blogId/dashboard` (Only accessible if the logged in user is the owner of the blog)
   * `LastPosts`
   * `PostsIndex`
   * `Buttons`
   * `Drafts`
   * `Resources`
-* `blogs/:blogId/newPost` (Only accessible if the logged in user is the owner of the blog)
+* `/blogs/:blogId/newPost` (Only accessible if the logged in user is the owner of the blog)
   * `newPostForm`
-* `posts/:postId`
+* `/posts/:postId`
   * `Post` Note: Posts can be truncated for non-subscribers
     * `PostBody`
     * `likes`
@@ -47,7 +47,7 @@
     * `BlogNavBar`
     * `PostsPreviewsIndex` 
       * `PostPreview`
-* 'posts/:postId/edit' (Only accessible if the logged in user is the owner of the blog)
+* '/posts/:postId/edit' (Only accessible if the logged in user is the owner of the blog)
   * `newPostForm` (Same form as creating a post but is populated with the posts existing content)
 
 
