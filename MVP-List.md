@@ -25,7 +25,7 @@ Fullstack is a clone of the popular blogging site, Substack. It allows anyone to
 ## 5. Subscribe (2 days)
 * Users can subscribe to the free version of any blog
 * Users can unsubscribe from any blog to which they are subscribed
-* Logged in users can view their subscriptions in account settings
+* Logged in users can view their subscriptions in account dashboard
 * Logged in users can click on a subscription and be redirected to show page
 * Logged out user's can't subscribe
 
