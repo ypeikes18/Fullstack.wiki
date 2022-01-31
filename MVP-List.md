@@ -4,15 +4,15 @@ Fullstack is a clone of the popular blogging site, Substack. It allows anyone to
 
 ## 2. Splash/Authentication (2 days)
 
-* Landing page allows user to login or sign up('get started') when user is logged out and to logout when logged in.
+* Landing page allows user to login or sign up('get started') when user is logged out and to logout when logged in
 * Will show error message if invalid login or signup info is entered
-* Functional demo login that can be used without creating a 'real' account.
-* Some posts will be subscriber only and there will be a point early in the post where only logged in subscribers can continue to read.
+* Functional demo login that can be used without creating a 'real' account
+* Some posts will be subscriber only and there will be a point early in the post where only logged in subscribers can continue to read
 
 ## 3. Blogs/Posts (2 days)
 
-* When logged in, users can create, edit and delete their own posts.
-* A blogs show page will show the titles  and subtitles of all its posts along with like and comment buttons. Only subscribers can click the like and comment buttons. 
+* When logged in, users can create, edit and delete their own posts
+* A blogs show page will show the titles  and subtitles of all its posts along with like buttons 
 * All users can view featured blogs on the splash page
 * Posts button links to users own posts
 * User can choose to edit his own post by clicking a button at the top of his post
@@ -23,7 +23,7 @@ Fullstack is a clone of the popular blogging site, Substack. It allows anyone to
 * The bottom of each post displays the comments
 
 ## 5. Subscribe (2 days)
-* Users can subscribe to the free version of any blog
+* Users can subscribe to to blogs
 * Users can unsubscribe from any blog to which they are subscribed
 * Logged in users can view their subscriptions in account dashboard
 * Logged in users can click on a subscription and be redirected to show page
@@ -31,7 +31,6 @@ Fullstack is a clone of the popular blogging site, Substack. It allows anyone to
 
 ## 6. Likes (1 day)
 * Logged in subscribers can like posts
-* Logged in users can like replies
 * Users can remove their likes
 
 ## 7. Production README (0.5 days)
